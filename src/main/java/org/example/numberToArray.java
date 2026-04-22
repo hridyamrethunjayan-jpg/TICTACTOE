@@ -5,6 +5,10 @@ import java.util.Scanner;
 public class numberToArray {
     public static void main(String[] args){
         int slot=getUserSlot();
+        if (slot < 1 || slot > 9) {
+            System.out.println("Invalid slot! Please enter between 1 and 9.");
+            return;
+        }
         System.out.println("Slot entered: "+slot);
         System.out.println("Row: "+getRowFromSlot(slot));
         System.out.println("Column: "+getColFromSlot(slot));
